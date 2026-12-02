@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base>
+  <section class="holding" aria-labelledby="holding-title">
+    <p class="mono muted">Status: under construction</p>
+    <h1 id="holding-title">Something is being built here.</h1>
+    <p class="muted">Content is on its way. Please check back soon.</p>
+  </section>
+</Base>
+
+<style>
+  .holding {
+    place-self: center;
+    display: grid;
+    gap: var(--space-4);
+    justify-items: center;
+    text-align: center;
+    padding: var(--space-8) var(--gutter);
+  }
+  h1 { font-size: var(--step-3); max-width: 18ch; }
+</style>
