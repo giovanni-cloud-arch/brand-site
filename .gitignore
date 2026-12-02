@@ -22,3 +22,8 @@ site/.astro/
 # OS / editor
 .DS_Store
 .vscode/
+
+# site
+site/node_modules/
+site/dist/
+site/.astro/

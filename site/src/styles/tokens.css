@@ -1,0 +1,72 @@
+/* Design tokens. Dark is the default; light comes from the OS or the toggle (data-theme). */
+
+:root {
+  color-scheme: dark;
+
+  /* colour */
+  --bg: #0b1020;
+  --surface: #121a2e;
+  --line: #24304a;
+  --text: #e6ebf5;
+  --muted: #9aa6bf;
+  --accent: #67d4f5;
+  --accent-ink: #0b1020; /* text on an accent fill */
+  --warn: #f2b45a;       /* "In progress" only */
+  --ok: #6fd39a;         /* "Live" only */
+  --star: #c9d4ea;
+
+  /* type */
+  --font-sans: 'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --step--1: clamp(0.8rem, 0.78rem + 0.1vw, 0.86rem);
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.1rem);
+  --step-1: clamp(1.2rem, 1.1rem + 0.5vw, 1.45rem);
+  --step-2: clamp(1.5rem, 1.3rem + 1vw, 2rem);
+  --step-3: clamp(2.25rem, 1.6rem + 3vw, 4rem);
+  --measure: 68ch;
+
+  /* space */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: clamp(4rem, 3rem + 5vw, 7rem);
+  --gutter: clamp(1rem, 0.5rem + 2.5vw, 2.5rem);
+  --max-width: 72rem;
+
+  --radius: 6px;
+  --border: 1px solid var(--line);
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme='dark']) {
+    color-scheme: light;
+    --bg: #f6f7fa;
+    --surface: #ffffff;
+    --line: #d6dbe6;
+    --text: #0f1626;
+    --muted: #4a556b;
+    --accent: #0b6f8c;
+    --accent-ink: #ffffff;
+    --warn: #8a5a00;
+    --ok: #1d7a45;
+    --star: #5b6a86;
+  }
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f6f7fa;
+  --surface: #ffffff;
+  --line: #d6dbe6;
+  --text: #0f1626;
+  --muted: #4a556b;
+  --accent: #0b6f8c;
+  --accent-ink: #ffffff;
+  --warn: #8a5a00;
+  --ok: #1d7a45;
+  --star: #5b6a86;
+}
